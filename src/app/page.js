@@ -28,7 +28,7 @@ export default function Home() {
   return (
     <main className="mx-auto max-w-5xl px-4 py-10 flex flex-col gap-8">
       <Hero
-        nama="Andi Pratama"
+        nama="Aulia Fitri Halimah"
         tagline="Siswa kelas X PPLG 1 SMK Brantas Karangkates, calon Junior Web Developer di Kelas Industri UBIG."
       />
 
